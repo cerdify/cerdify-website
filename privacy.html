@@ -51,7 +51,7 @@
 </header>
 <main id="main">
 <h1>Privacy Notice</h1>
-<p class="meta">Effective 23 November 2026 · Beta version</p>
+<p class="meta">Effective 21 December 2026 · Beta version</p>
 
 <p>Cerdify Software, LLC provides software that helps businesses review their accounting records, organize supporting evidence and find gaps before the books are closed. This notice explains what personal information we handle and how. When we process a customer's accounting records on that customer's behalf, the customer decides why the records are processed, and our agreement with the customer also applies.</p>
 <p>Questions or requests: <a href="mailto:support@cerdify.com">support@cerdify.com</a>.</p>
@@ -65,7 +65,7 @@
 <p>Please upload only the records your review needs. We do not ask for payment card details, passwords for other services, or unrelated sensitive records such as health or identity documents.</p>
 
 <h2>2. How we use information</h2>
-<p>We use information to sign you in, provide the features you use, process and display your records, produce the findings and exports you ask for, support you, protect the service, investigate incidents, administer our agreements and meet legal obligations. We do not sell your information, use it for advertising, or use your accounting records to train AI models.</p>
+<p>We use information to sign you in, provide the features you use, process and display your records, produce the findings and exports you ask for, support you, protect the service, investigate incidents, administer our agreements and meet legal obligations. We do not sell your information, use it for advertising, or use your accounting records to train AI models, and our AI provider does not use them to train its models either.</p>
 
 <h2>3. Connected accounting systems</h2>
 <p>If you connect an accounting system such as QuickBooks Online, Cerdify reads your company information, chart of accounts, transactions and standard reports (such as the trial balance and profit and loss) for the periods you choose. We use this data only to provide your review in Cerdify.</p>
@@ -79,12 +79,14 @@
   <tbody>
     <tr><td>Replit (running on Google Cloud)</td><td>Hosts the application, its database and file storage</td></tr>
     <tr><td>Clerk</td><td>Sign-in and account security</td></tr>
+    <tr><td>Anthropic</td><td>Runs Claude, the AI model Cerdify uses to review your books and answer your questions about the results (see below)</td></tr>
     <tr><td>Google Cloud</td><td>Reads text from documents you choose to process, and keeps encrypted off-site backups</td></tr>
     <tr><td>Google Workspace</td><td>Email, if you write to us</td></tr>
     <tr><td>GitHub</td><td>Hosts this website; it keeps standard request logs. It receives no accounting records</td></tr>
   </tbody>
 </table>
-<p>Your accounting system (for example Intuit QuickBooks Online) is your own provider under your own agreement with it, not ours. An optional AI feature that explains results is switched off. Before we turn it on, we will update this notice to say what it sends and to whom.</p>
+<p>Your accounting system (for example Intuit QuickBooks Online) is your own provider under your own agreement with it, not ours.</p>
+<p><strong>How Cerdify uses AI.</strong> Cerdify uses Claude, an AI model provided by Anthropic, as part of its review. Claude reads the parts of your records a check needs, such as account names, transaction lines, memos, vendor and customer names, amounts, dates and fixed-asset descriptions, together with any facts or questions you type into Cerdify. It uses them to judge things like a prepaid term, an asset's useful life or whether a finding holds up, and to answer your questions about your results. Claude never receives your accounting-system credentials, and it cannot post anything: an entry reaches your books only after a reviewer in your organization approves it. Anthropic processes this data for us under its data processing terms, does not use it to train its models, and deletes it within 30 days unless its terms require it to keep it longer for safety or legal reasons.</p>
 <p>We may also disclose information when the law requires it, to protect the rights and safety of our users or the service, or as part of a business transfer with equivalent protections.</p>
 
 <h2>5. Cookies</h2>
